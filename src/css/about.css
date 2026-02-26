@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+.welcome-section {
+    background-color: #F7F4EB;
+    padding: 4.375rem 7.5rem;
+    font-family: 'Geist', sans-serif;
+    color: #000000;
+    line-height: 2rem;
+}
+
+.title {
+    color: #000000;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+    text-align: left;
+    padding-right: 2.5rem;
+    margin-left: 1rem;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    gap: 2.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.text-block {
+    flex: 1;
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
+
+.consult-button {
+    display: inline-block;
+    background-color: #31110F;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 1.0625rem 1.75rem;
+    margin-left: 1rem;
+    border-radius: 1.875rem;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+@media (max-width: 56.25rem) {
+    .welcome-section {
+        padding: 3.125rem 3.75rem;
+    }
+
+    .title {
+        font-size: 1.85rem;
+        padding-right: 1.25rem;
+    }
+
+    .content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.875rem;
+    }
+
+    .text-block {
+        font-size: 1rem;
+    }
+
+    .consult-button {
+        margin-left: 1.5rem;
+        padding: 0.65rem 1.5rem;
+        font-size: 0.95rem;
+        border-radius: 1.25rem;
+    }
+}
+
+@media (max-width: 37.5rem) {
+    .welcome-section {
+        padding: 1.875rem 1.5625rem;
+    }
+
+    .title {
+        font-size: 1.6rem;
+        text-align: left;
+        margin-left: 1px;
+        padding-right: 0;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+        gap: 1.125rem;
+    }
+
+    .text-block {
+        font-size: 0.95rem;
+        line-height: 1.55;
+    }
+
+    .consult-button {
+        padding: 0.75rem 1.25rem;
+        font-size: 0.95rem;
+        width: 100%;
+        max-width: 18.75rem;
+        margin: 0.9375rem auto 0;
+        text-align: center;
+    }
+}
